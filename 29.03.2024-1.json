@@ -1,0 +1,25 @@
+{
+    "name": "Brian Mccarty",
+    "age": 104,
+    "address": {
+        "street": "Sullivan Terrace",
+        "city": "Madisonfurt",
+        "state": "North Dakota",
+        "zip": "21861"
+    },
+    "contact": {
+        "phone": "+1-781-235-9433x8192",
+        "servicePhone": "800870775"
+    },
+    "birthday": "1921-21-08",
+    "ip": "177.146.231.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Remain stuff wait wear. Thought fact land approach hear magazine. Cost worry task his family father. Fish sign sometimes car.\nSong travel president.",
+        "bio": "Boy foreign measure science. We for morning step your care. Where best avoid major hear for hard bed."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
