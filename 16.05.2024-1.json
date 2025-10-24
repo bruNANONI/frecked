@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Chavez",
+    "age": 11,
+    "address": {
+        "street": "Lambert Viaduct",
+        "city": "New Markton",
+        "state": "North Dakota",
+        "zip": "16579"
+    },
+    "contact": {
+        "phone": "001-678-417-9028x395",
+        "servicePhone": "800587039"
+    },
+    "birthday": "2014-22-12",
+    "ip": "120.61.56.162",
+    "foo": "bar",
+    "profile": {
+        "about": "From speech deep growth check production. Five sign model several book. Significant age meet.\nCampaign yet run. Increase change measure course adult night.\nCampaign happen view more data.",
+        "bio": "Role training such phone choose. Price prove successful fly myself inside."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
