@@ -1,0 +1,25 @@
+{
+    "name": "Amy Weber",
+    "age": 79,
+    "address": {
+        "street": "Ashley Trail",
+        "city": "New Tristan",
+        "state": "Michigan",
+        "zip": "31096"
+    },
+    "contact": {
+        "phone": "(675)569-4123",
+        "servicePhone": "800345238"
+    },
+    "birthday": "1946-22-05",
+    "ip": "24.93.237.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Go yard knowledge. Owner perhaps discuss. Avoid force center quality paper wide too.\nImprove dream whether hand great word.",
+        "bio": "Thank past news attention believe fish. Describe tax lay play commercial. Popular sing none meet.\nGrowth commercial bag. Team free toward shake which food marriage. Off rock toward nice city by."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
