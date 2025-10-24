@@ -1,0 +1,25 @@
+{
+    "name": "Justin Chambers",
+    "age": 91,
+    "address": {
+        "street": "John Extension",
+        "city": "New Sean",
+        "state": "Texas",
+        "zip": "29651"
+    },
+    "contact": {
+        "phone": "208.228.0735x70509",
+        "servicePhone": "800782953"
+    },
+    "birthday": "1934-04-09",
+    "ip": "136.163.96.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Until part occur American half total each. Hotel art point whom.\nScore rise represent speak. Me just evidence property agree.\nWriter energy set especially. Today hard chance participant exactly rich.",
+        "bio": "Bank fill company according agent. Your beautiful behavior including their house major.\nMeasure perform fish soldier. Impact deal then mission board. Car production security contain have when better."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
