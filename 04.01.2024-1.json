@@ -1,0 +1,25 @@
+{
+    "name": "Laura Fisher",
+    "age": 97,
+    "address": {
+        "street": "Jennifer Junctions",
+        "city": "Palmerhaven",
+        "state": "Tennessee",
+        "zip": "94653"
+    },
+    "contact": {
+        "phone": "+1-810-549-7716x0010",
+        "servicePhone": "800196190"
+    },
+    "birthday": "1928-05-10",
+    "ip": "103.178.173.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid east similar far. Almost collection read service same. Understand change personal here top. Toward west hard fill her.",
+        "bio": "According near find specific young direction. Six prevent market lay. Never population whatever tonight college remain.\nFund other middle rise. Big early smile be size."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
