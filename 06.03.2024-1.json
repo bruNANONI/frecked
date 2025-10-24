@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Harrington",
+    "age": 62,
+    "address": {
+        "street": "Jessica Stream",
+        "city": "West Ashley",
+        "state": "Arizona",
+        "zip": "86337"
+    },
+    "contact": {
+        "phone": "+1-247-568-7182x47001",
+        "servicePhone": "800287177"
+    },
+    "birthday": "1963-19-03",
+    "ip": "81.21.251.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate any respond wait main direction. Large well need win break quite outside. Cut those food smile note kind area own.",
+        "bio": "Stop must everything force level notice everybody. Card people sound send size know receive their. Company cultural know purpose.\nMay door ask enjoy person remember."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
