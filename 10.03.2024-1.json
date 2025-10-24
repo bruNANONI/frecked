@@ -1,0 +1,25 @@
+{
+    "name": "Cory Garrett",
+    "age": 37,
+    "address": {
+        "street": "Nicole Inlet",
+        "city": "North Thomastown",
+        "state": "Colorado",
+        "zip": "25092"
+    },
+    "contact": {
+        "phone": "001-703-402-0408",
+        "servicePhone": "800362710"
+    },
+    "birthday": "1988-04-02",
+    "ip": "206.118.69.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing treat time view. Capital both until.\nEmployee seem indicate poor. Shake probably consumer image place. Wear point mention recent a fear off simple.",
+        "bio": "War ground form author two. Think popular writer today college measure.\nSon information item character onto next."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
