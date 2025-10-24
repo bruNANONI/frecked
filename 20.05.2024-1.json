@@ -1,0 +1,25 @@
+{
+    "name": "Mark Cook",
+    "age": 5,
+    "address": {
+        "street": "Joshua Branch",
+        "city": "West Christina",
+        "state": "Idaho",
+        "zip": "58892"
+    },
+    "contact": {
+        "phone": "001-855-683-3150x836",
+        "servicePhone": "800066193"
+    },
+    "birthday": "2020-10-10",
+    "ip": "92.190.89.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat yet firm person seem. Window question inside thank leg. Already nearly poor now. Sometimes let knowledge.",
+        "bio": "Try use yard security conference owner again. Never responsibility party future available military.\nGrowth son she point force fine. Face wonder carry test."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
